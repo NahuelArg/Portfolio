@@ -46,7 +46,7 @@
     },
     "shiftManagementSystem": {
       "name": "Sistema de Gestión de Turnos",
-      "description": "SaaS B2B multi-tenant de reservas en producción. RBAC de 3 roles (Guards de NestJS), JWT con refresh tokens y detección de conflictos con transacciones atómicas de Prisma. ~220 tests en Jest (unitarios + e2e contra PostgreSQL real), CI con GitHub Actions, auditoría de seguridad de 24 issues y API documentada con Swagger."
+      "description": "SaaS B2B multi-tenant de reservas en producción. RBAC de 3 roles (Guards de NestJS), autenticación JWT y reservas sin race conditions mediante transacciones de PostgreSQL con advisory locks por negocio. ~220 tests en Jest (unitarios + e2e contra PostgreSQL real), CI con GitHub Actions, auditoría de seguridad de 24 issues y API documentada con Swagger."
     },
     "countriesInfoApp": {
       "name": "Countries Info App",
@@ -67,7 +67,7 @@
 "about": {
     "introduction": "Sobre mí",
     "overview": "Descripción general.",
-    "description": "Desarrollador backend junior (NestJS · TypeScript · PostgreSQL). Cursando DAM en ILERNA, con prácticas FCT a partir de junio de 2027 (Bizkaia o remoto). En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, Shift Management, es un SaaS multi-tenant de reservas en producción con RBAC, JWT con refresh tokens, ~220 tests, CI con GitHub Actions y una auditoría de seguridad de 24 issues. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano.",
+    "description": "Desarrollador backend junior (NestJS · TypeScript · PostgreSQL). Cursando DAM en ILERNA, con prácticas FCT a partir de junio de 2027 (Bizkaia o remoto). En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, Shift Management, es un SaaS multi-tenant de reservas en producción con RBAC, autenticación JWT, ~220 tests, CI con GitHub Actions y una auditoría de seguridad de 24 issues. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano.",
     "languagesLabel": "Idiomas",
     "languages": "Español nativo · Inglés B1 (EF SET 45/100: lectura y comprensión auditiva) ·",
     "certLink": "Ver certificado"

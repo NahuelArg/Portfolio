@@ -1,0 +1,40 @@
+/*
+ * Estilos compartidos por cv-es.html y cv-en.html.
+ * El CV se escribe en HTML y se exporta a PDF con Chromium (ver render.cjs):
+ * así el texto vive en el repo (versionable con git, con diffs legibles)
+ * en vez de editar un PDF binario a mano.
+ */
+@page { size: A4; margin: 11mm 12mm 10mm; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  /* DejaVu Sans: la misma fuente que el PDF original, disponible en Linux. */
+  font-family: 'DejaVu Sans', Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.25;
+  color: #111;
+}
+
+h1 { font-size: 22pt; line-height: 1.1; margin-bottom: 3pt; }
+.headline { font-weight: bold; font-size: 10.5pt; margin-bottom: 4pt; }
+.contact { margin-bottom: 1pt; }
+
+/* Títulos de sección con línea inferior, como en el original. */
+h2 {
+  font-size: 11pt;
+  text-transform: uppercase;
+  border-bottom: 1px solid #666;
+  padding-bottom: 1pt;
+  margin: 7pt 0 3pt;
+}
+
+a { color: #1a4fa0; text-decoration: none; }
+
+.entry { margin-top: 4pt; }
+.entry:first-of-type { margin-top: 0; }
+.stack { font-style: italic; color: #444; }
+.meta { color: #222; }
+
+ul { margin-left: 13pt; }
+li { margin: 0.5pt 0; }
