@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV Nahuel Argañaraz (ES)</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<h1>Nahuel Argañaraz</h1>
+<p class="headline">Backend Developer Junior · NestJS · TypeScript · PostgreSQL</p>
+<p class="contact">nahuel.arganaraz.dev@gmail.com · +34 682 723 174 · Gernika-Lumo, Bizkaia</p>
+<p class="contact"><a href="https://linkedin.com/in/nahuel-arganaraz">linkedin.com/in/nahuel-arganaraz</a> · <a href="https://github.com/NahuelArg">github.com/NahuelArg</a> · <a href="https://portfolio-ivory-eight-35.vercel.app">portfolio-ivory-eight-35.vercel.app</a></p>
+
+<h2>Perfil</h2>
+<p>Desarrollador backend junior con foco en NestJS, TypeScript e integraciones empresariales. Tengo en producción un SaaS multi-tenant de gestión de turnos (RBAC + JWT, ~220 tests, CI con GitHub Actions) y reduje ~3 h diarias de trabajo manual con una integración Google Sheets ↔ Pipedrive CRM. Mis proyectos (reservas, turnos, control de caja) resuelven problemas que viví en 10 años de hostelería. Cursando DAM, con prácticas FCT a partir de junio de 2027.</p>
+
+<h2>Experiencia laboral</h2>
+<div class="entry">
+  <p><b>Backend Developer (prácticas)</b> <span class="meta">· IdPartners · Presencial, Mendoza (Argentina) · 10/2024 – 12/2024</span></p>
+  <ul>
+    <li>Reduje ~3 h diarias de trabajo manual del equipo de ventas con una integración bidireccional Google Sheets ↔ Pipedrive CRM (cliente Aguartec, sector acuicultura).</li>
+    <li>Exploré los endpoints de la API REST de Pipedrive con Postman y automaticé con Google Apps Script la sincronización de productos, precios y deals, eliminando la entrada manual de datos.</li>
+    <li>Garanticé la integridad de los datos en actualizaciones concurrentes con validación y manejo de errores.</li>
+  </ul>
+</div>
+<div class="entry">
+  <p><b>Student Teaching Assistant</b> <span class="meta">· Henry · Argentina · 05/2024 – 11/2024 (media jornada)</span></p>
+  <ul>
+    <li>Resolví dudas y hice debugging con alumnos de cohortes posteriores en sesiones individuales y grupales.</li>
+    <li>Expliqué conceptos como componentes de React, middlewares en Node.js y modelado de datos con Sequelize y MongoDB.</li>
+  </ul>
+</div>
+<p class="entry"><b>Otra experiencia:</b> hostelería y atención al cliente en Argentina y España (~10 años, actualidad).</p>
+
+<h2>Proyectos</h2>
+<div class="entry">
+  <p><b>Shift Management System</b> <span class="meta">· SaaS B2B de gestión de turnos (en producción)</span></p>
+  <p class="stack">NestJS · TypeScript · Prisma · PostgreSQL (Supabase) · React 19 · Docker · Swagger · GitHub Actions</p>
+  <ul>
+    <li>Construí un SaaS multi-tenant con RBAC de 3 roles (Guards de NestJS) y autenticación JWT; las transacciones de PostgreSQL con advisory locks por negocio evitan reservas duplicadas en concurrencia.</li>
+    <li>Aseguré la calidad con ~220 tests en Jest (unitarios y e2e con Supertest contra PostgreSQL real) y un pipeline de CI en GitHub Actions: lint, migraciones, tests y build en cada PR, más smoke tests diarios contra producción.</li>
+    <li>Resolví 24 issues de una auditoría de seguridad propia (GitHub Issues → PR → merge) y endurecí la API con rate limiting, consultas acotadas por rol y reservas sin race conditions. API documentada con Swagger/OpenAPI y desplegada con Docker en Render + Vercel.</li>
+  </ul>
+  <p>Demo: <a href="https://shift-management-livid.vercel.app">shift-management-livid.vercel.app</a> · Repositorio: <a href="https://github.com/NahuelArg/shift-management">github.com/NahuelArg/shift-management</a></p>
+</div>
+<div class="entry">
+  <p><b>Cash Register MVP</b> <span class="meta">· Sistema de control de caja</span></p>
+  <p class="stack">NestJS · Prisma · MySQL · React · Zustand · TypeScript</p>
+  <ul>
+    <li>Implementé apertura/cierre de caja como operaciones atómicas con Prisma y reportes financieros con agregaciones SQL, con estado optimista en frontend.</li>
+  </ul>
+  <p>Demo: <a href="https://cash-register-mvp.vercel.app">cash-register-mvp.vercel.app</a></p>
+</div>
+
+<h2>Formación</h2>
+<p class="entry"><b>DAM — Desarrollo de Aplicaciones Multiplataforma</b> · ILERNA (online) · 09/2026 – actualidad (en curso). Prácticas FCT a partir de junio de 2027.</p>
+<p class="entry"><b>Full Stack Web Development (+800 h)</b> · Bootcamp Henry · 04/2024 – 08/2024. Prácticas posteriores en IdPartners.</p>
+<p class="entry"><b>Formación autodidacta en backend</b> · NestJS, Prisma, testing, Docker, seguridad · 2023 – actualidad</p>
+
+<h2>Conocimientos</h2>
+<ul>
+  <li><b>Backend:</b> NestJS, Node.js, Prisma ORM, REST APIs, JWT, Swagger/OpenAPI</li>
+  <li><b>Bases de datos:</b> PostgreSQL, MySQL, SQL</li>
+  <li><b>Frontend:</b> React, TypeScript</li>
+  <li><b>Testing y DevOps:</b> Jest, Supertest, Postman, Docker, GitHub Actions (CI), Git/GitHub</li>
+  <li><b>Arquitectura:</b> arquitectura en capas, SOLID, Dependency Injection</li>
+  <li><b>Desarrollo asistido por IA:</b> Claude para debugging, revisión de código y generación de tests, revisando y testeando todo lo generado</li>
+</ul>
+
+<h2>Idiomas</h2>
+<p>Español nativo · Inglés B1 (certificado EF SET 45/100: lectura y comprensión auditiva)</p>
+
+</body>
+</html>

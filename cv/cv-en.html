@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV Nahuel Argañaraz (EN)</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<h1>Nahuel Argañaraz</h1>
+<p class="headline">Junior Backend Developer · NestJS · TypeScript · PostgreSQL</p>
+<p class="contact">nahuel.arganaraz.dev@gmail.com · +34 682 723 174 · Gernika-Lumo, Bizkaia (Spain)</p>
+<p class="contact"><a href="https://linkedin.com/in/nahuel-arganaraz">linkedin.com/in/nahuel-arganaraz</a> · <a href="https://github.com/NahuelArg">github.com/NahuelArg</a> · <a href="https://portfolio-ivory-eight-35.vercel.app">portfolio-ivory-eight-35.vercel.app</a></p>
+
+<h2>Profile</h2>
+<p>Junior backend developer focused on NestJS, TypeScript and business integrations. I have a multi-tenant shift-management SaaS in production (RBAC + JWT, ~220 tests, CI with GitHub Actions) and cut ~3 hours of daily manual work with a Google Sheets ↔ Pipedrive CRM integration. My projects (bookings, shifts, cash control) solve problems I lived through in 10 years of hospitality. Currently studying DAM, with an internship (FCT) available from June 2027.</p>
+
+<h2>Work experience</h2>
+<div class="entry">
+  <p><b>Backend Developer (internship)</b> <span class="meta">· IdPartners · On-site, Mendoza (Argentina) · 10/2024 – 12/2024</span></p>
+  <ul>
+    <li>Cut ~3 hours of daily manual work for the sales team with a bidirectional Google Sheets ↔ Pipedrive CRM integration (client Aguartec, aquaculture sector).</li>
+    <li>Explored the Pipedrive REST API endpoints with Postman and automated product, price and deal sync with Google Apps Script, removing manual data entry.</li>
+    <li>Ensured data integrity during concurrent updates with validation and error handling.</li>
+  </ul>
+</div>
+<div class="entry">
+  <p><b>Student Teaching Assistant</b> <span class="meta">· Henry · Argentina · 05/2024 – 11/2024 (part-time)</span></p>
+  <ul>
+    <li>Helped students from later cohorts solve problems and debug code in one-on-one and group sessions.</li>
+    <li>Explained concepts such as React components, Node.js middlewares and data modeling with Sequelize and MongoDB.</li>
+  </ul>
+</div>
+<p class="entry"><b>Other experience:</b> hospitality and customer service in Argentina and Spain (~10 years, present).</p>
+
+<h2>Projects</h2>
+<div class="entry">
+  <p><b>Shift Management System</b> <span class="meta">· B2B shift-booking SaaS (in production)</span></p>
+  <p class="stack">NestJS · TypeScript · Prisma · PostgreSQL (Supabase) · React 19 · Docker · Swagger · GitHub Actions</p>
+  <ul>
+    <li>Built a multi-tenant SaaS with 3-role RBAC (NestJS Guards) and JWT authentication; PostgreSQL transactions with per-business advisory locks prevent double bookings under concurrency.</li>
+    <li>Ensured quality with ~220 Jest tests (unit and e2e with Supertest against a real PostgreSQL database) and a GitHub Actions CI pipeline: lint, migrations, tests and build on every PR, plus daily smoke tests against production.</li>
+    <li>Resolved 24 issues from my own security audit (GitHub Issues → PR → merge) and hardened the API with rate limiting, role-scoped queries and race-free bookings. API documented with Swagger/OpenAPI and deployed with Docker on Render + Vercel.</li>
+  </ul>
+  <p>Demo: <a href="https://shift-management-livid.vercel.app">shift-management-livid.vercel.app</a> · Repository: <a href="https://github.com/NahuelArg/shift-management">github.com/NahuelArg/shift-management</a></p>
+</div>
+<div class="entry">
+  <p><b>Cash Register MVP</b> <span class="meta">· Cash-control system</span></p>
+  <p class="stack">NestJS · Prisma · MySQL · React · Zustand · TypeScript</p>
+  <ul>
+    <li>Implemented cash opening/closing as atomic operations with Prisma and financial reports with SQL aggregations, with optimistic state on the frontend.</li>
+  </ul>
+  <p>Demo: <a href="https://cash-register-mvp.vercel.app">cash-register-mvp.vercel.app</a></p>
+</div>
+
+<h2>Education</h2>
+<p class="entry"><b>DAM — Higher Vocational Diploma in Cross-Platform Application Development</b> · ILERNA (online) · 09/2026 – present (in progress). Internship (FCT) available from June 2027.</p>
+<p class="entry"><b>Full Stack Web Development (800+ h)</b> · Henry Bootcamp · 04/2024 – 08/2024. Followed by an internship at IdPartners.</p>
+<p class="entry"><b>Self-taught backend training</b> · NestJS, Prisma, testing, Docker, security · 2023 – present</p>
+
+<h2>Skills</h2>
+<ul>
+  <li><b>Backend:</b> NestJS, Node.js, Prisma ORM, REST APIs, JWT, Swagger/OpenAPI</li>
+  <li><b>Databases:</b> PostgreSQL, MySQL, SQL</li>
+  <li><b>Frontend:</b> React, TypeScript</li>
+  <li><b>Testing &amp; DevOps:</b> Jest, Supertest, Postman, Docker, GitHub Actions (CI), Git/GitHub</li>
+  <li><b>Architecture:</b> layered architecture, SOLID, Dependency Injection</li>
+  <li><b>AI-assisted development:</b> Claude for debugging, code review and test generation, reviewing and testing everything it produces</li>
+</ul>
+
+<h2>Languages</h2>
+<p>Spanish (native) · English B1 (EF SET certificate 45/100: reading and listening)</p>
+
+</body>
+</html>
