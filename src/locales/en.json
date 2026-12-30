@@ -43,11 +43,13 @@
     "cashRegisterSystem":
     {
       "name": "Cash Register MVP",
+      "highlights": ["Atomic operations with Prisma", "Reports with SQL aggregations"],
       "description": "Cash-control system for small businesses. Cash opening/closing as atomic operations with Prisma, financial reports with SQL aggregations and optimistic state on the frontend with Zustand."
     },
     "shiftManagementSystem":
     {
       "name": "Shift Management System",
+      "highlights": ["Multi-tenant SaaS · RBAC · JWT", "~220 tests", "CI with GitHub Actions"],
       "description": "Multi-tenant B2B booking SaaS in production. 3-role RBAC (NestJS Guards), JWT authentication and race-free bookings via PostgreSQL transactions with per-business advisory locks. ~220 Jest tests (unit + e2e against real PostgreSQL), GitHub Actions CI, a 24-issue security audit and a Swagger-documented API."
     },
     "countriesInfoApp":
@@ -80,6 +82,8 @@
     "certLink": "View certificate"
 },
 "works": {
+    "code": "code",
+    "demo": "demo",
     "mywork": "My Work",
     "projects": "Projects",
     "description": "Projects I built end to end, from the data model to deployment. Each one includes source code and a live demo."

@@ -6,13 +6,13 @@ import TerminalSection from "./TerminalSection";
 describe("TerminalSection", () => {
     it("exposes a named region with its anchor and command", () => {
         render(
-            <TerminalSection id="projects" command="/proyectos" title="Proyectos">
+            <TerminalSection id="projects" command="/proyectos" note="Mis proyectos" title="Proyectos">
                 <p>contenido</p>
             </TerminalSection>
         );
         const region = screen.getByRole("region", { name: "Proyectos" });
         expect(region).toHaveAttribute("id", "projects");
-        expect(region).toHaveTextContent("/proyectos");
+        expect(region).toHaveTextContent("/proyectos# Mis proyectos");
         expect(region).toHaveTextContent("contenido");
     });
 });

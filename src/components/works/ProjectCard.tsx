@@ -1,54 +1,60 @@
-import {FC} from 'react';
-import {IProject} from "../../models/constants.model";
-import {motion} from "framer-motion";
-import Tilt from "react-parallax-tilt";
-import {github, link} from "../../assets";
-import {fadeIn} from "../../utils/motion";
-import { useTranslation } from 'react-i18next';
+import { FC } from "react";
+import { useTranslation } from "react-i18next";
+import { IProject, IProjectCopy } from "../../models/constants.model";
+import OutputLine from "../terminal/OutputLine";
 
-interface IProjectCardProps  {
+interface IProjectCardProps {
     project: IProject;
 }
 
-const ProjectCard: FC<IProjectCardProps> = ({project}) => {
-    const {t} = useTranslation();
-    const projectList = t(`projects.${project.slug}`, { returnObjects: true }) as Record<string, string>;
-    
+const ProjectCard: FC<IProjectCardProps> = ({ project }) => {
+    const { t } = useTranslation();
+    const copy = t(`projects.${project.slug}`, { returnObjects: true }) as IProjectCopy;
+    const links = [
+        { label: t("works.code"), href: project.source_code_link },
+        { label: t("works.demo"), href: project.app_link },
+    ];
+
     return (
-        <motion.div variants={fadeIn("up", "spring", project.id * 0.5, 0.75)}>
-            <Tilt
-                glareMaxOpacity={45}
-                transitionSpeed={450}
-                className="bg-gradient-to-r from-[#0f2410] to-[#a1d5a0] p-5 rounded-2xl sm:w-[360px] w-full h-full flex flex-col"
-            >
-                <div className="relative w-full h-[230px]">
-                    <img src={project.image} alt={projectList.name} className="w-full h-full rounded-2xl"/>
-                    <div className="absolute inset-0 flex m-3 card-img_hover">
-                        {project.source_code_link && (
-                            <a className="black-gradient mr-auto w-10 h-10 rounded-full flex justify-center items-center cursor-pointer"
-                               href={project.source_code_link} target="_blank">
-                                <img src={github} alt="github" className="w-3/4 h-3/4 object-contain bg-[#a1d5a0] rounded-full"/>
-                            </a>
-                        )}
-                        {project.app_link && (
-                            <a className="black-gradient ml-auto w-10 h-10 rounded-full flex justify-center items-center cursor-pointer"
-                               href={project.app_link} target="_blank">
-                                <img src={link} alt="link" className="w-3/5 h-3/5 object-contain  bg-[#a1d5a0] rounded-full"/>
-                            </a>
-                        )}
-                    </div>
-                </div>
-                <div className="mt-5">
-                    <h3 className="text-[#cae8ca] font-bold text-xl">{projectList.name}</h3>
-                    <p className="mt-2 text-[#cae8ca] text-sm">{projectList.description}</p>
-                </div>
-                <div className="flex flex-wrap gap-2 mt-4 pt-4">
-                    {project.tags.map((tag) => (
-                        <span key={`${project.slug}-${tag.name}`} className={`text-xs ${tag.color}`}>#{tag.name}</span>
+        <article className="grid gap-6 lg:grid-cols-2 lg:gap-10">
+            <div>
+                <h3 className="font-mono text-lg font-semibold">
+                    <span aria-hidden="true" className="mr-3 text-accent">●</span>
+                    {copy.name}
+                </h3>
+                <div className="mt-3 space-y-1">
+                    {copy.highlights.map(highlight => (
+                        <OutputLine key={highlight}>{highlight}</OutputLine>
                     ))}
                 </div>
-            </Tilt>
-        </motion.div>
+                <p className="mt-4 leading-relaxed">{copy.description}</p>
+                <p className="mt-4 font-mono text-xs leading-relaxed text-muted">
+                    {project.tags.map(tag => `#${tag}`).join(" ")}
+                </p>
+                <div className="mt-5 flex gap-3 font-mono text-sm">
+                    {links.map(({ label, href }) => href && (
+                        <a
+                            key={label}
+                            href={href}
+                            aria-label={`${label}: ${copy.name}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="rounded border border-line px-4 py-2 text-accent transition-colors hover:border-accent"
+                        >
+                            {label}
+                        </a>
+                    ))}
+                </div>
+            </div>
+            <img
+                src={project.image.src}
+                width={project.image.width}
+                height={project.image.height}
+                alt={copy.name}
+                loading="lazy"
+                className="h-auto w-full self-start rounded border border-line"
+            />
+        </article>
     );
 };
 
