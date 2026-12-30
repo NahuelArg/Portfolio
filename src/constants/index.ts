@@ -20,6 +20,8 @@ import {
     postman,
     jwt,
     googleappsscript,
+    barCostes,
+    hotelLlmChat,
     cashRegister,
     shiftManagement,
 } from "../assets";
@@ -114,21 +116,20 @@ export const experiences: ReadonlyArray<IExperience> = [
 
 export const projects: ReadonlyArray<IProject> = [
     {
-        slug: "cashRegisterSystem",
+        slug: "barCostes",
         id: 1,
-        name: "Cash Register System",
-        description: "Cash register system for small businesses with atomic transactions.",
+        name: "Bar Costes",
+        description: "Cost control for a bar, with AI invoice reading and human review.",
         tags: [
-            { id: 1, name: "react", color: "blue-text-gradient" },
-            { id: 2, name: "typescript", color: "text-blue-700" },
-            { id: 3, name: "nestjs", color: "text-pink-500" },
-            { id: 4, name: "mysql", color: "text-blue-500" },
-            { id: 5, name: "prisma", color: "text-green-600" },
-            { id: 6, name: "zustand", color: "text-purple-500" },
+            { id: 1, name: "java", color: "text-orange-400" },
+            { id: 2, name: "spring-boot", color: "text-green-600" },
+            { id: 3, name: "postgresql", color: "text-blue-500" },
+            { id: 4, name: "react", color: "blue-text-gradient" },
+            { id: 5, name: "typescript", color: "text-blue-700" },
+            { id: 6, name: "claude-api", color: "text-yellow-500" },
         ],
-        image: cashRegister,
-        source_code_link: 'https://github.com/NahuelArg/cash-register-mvp',
-        app_link: "https://cash-register-mvp.vercel.app"
+        image: barCostes,
+        source_code_link: "https://github.com/NahuelArg/bar-costes",
     },
     {
         slug: "shiftManagementSystem",
@@ -149,9 +150,41 @@ export const projects: ReadonlyArray<IProject> = [
         source_code_link: "https://github.com/NahuelArg/shift-management",
         app_link: "https://shift-management-livid.vercel.app"
     },
+    {
+        slug: "cashRegisterSystem",
+        id: 3,
+        name: "Cash Register System",
+        description: "Cash register system for small businesses with atomic transactions.",
+        tags: [
+            { id: 1, name: "react", color: "blue-text-gradient" },
+            { id: 2, name: "typescript", color: "text-blue-700" },
+            { id: 3, name: "nestjs", color: "text-pink-500" },
+            { id: 4, name: "postgresql", color: "text-blue-500" },
+            { id: 5, name: "prisma", color: "text-green-600" },
+            { id: 6, name: "zustand", color: "text-purple-500" },
+        ],
+        image: cashRegister,
+        source_code_link: 'https://github.com/NahuelArg/cash-register-mvp',
+        app_link: "https://cash-register-mvp.vercel.app"
+    },
+    {
+        slug: "hotelLlmChat",
+        id: 4,
+        name: "LLM chat for hotel reputation analysis",
+        description: "Technical test: Gemini and n8n chat that analyses hotel reviews.",
+        tags: [
+            { id: 1, name: "gemini", color: "text-blue-500" },
+            { id: 2, name: "n8n", color: "text-pink-500" },
+            { id: 3, name: "javascript", color: "text-yellow-500" },
+            { id: 4, name: "google-sheets", color: "text-green-600" },
+        ],
+        image: hotelLlmChat,
+        source_code_link: "https://github.com/NahuelArg/agent_conversational",
+        app_link: "https://github.com/NahuelArg/agent_conversational/blob/main/demo-agente-hoteles.mp4",
+    },
     // Countries Info App - uncomment when screenshot is available
     // {
-    //     id: 4,
+    //     id: 5,
     //     name: "Countries Info App",
     //     description: "Express.js backend as proxy/aggregator for external APIs with Chart.js visualization.",
     //     tags: [

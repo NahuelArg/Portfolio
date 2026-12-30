@@ -8,12 +8,12 @@
 <body>
 
 <h1>Nahuel Argañaraz</h1>
-<p class="headline">Junior Backend Developer · NestJS · TypeScript · PostgreSQL</p>
+<p class="headline">Junior Software Developer · Backend &amp; Full Stack</p>
 <p class="contact">nahuel.arganaraz.dev@gmail.com · +34 682 723 174 · Gernika-Lumo, Bizkaia (Spain)</p>
 <p class="contact"><a href="https://linkedin.com/in/nahuel-arganaraz">linkedin.com/in/nahuel-arganaraz</a> · <a href="https://github.com/NahuelArg">github.com/NahuelArg</a> · <a href="https://portfolio-ivory-eight-35.vercel.app">portfolio-ivory-eight-35.vercel.app</a></p>
 
 <h2>Profile</h2>
-<p>Junior backend developer focused on NestJS, TypeScript and business integrations. I have a multi-tenant shift-management SaaS in production (RBAC + JWT, ~220 tests, CI with GitHub Actions) and cut ~3 hours of daily manual work with a Google Sheets ↔ Pipedrive CRM integration. My projects (bookings, shifts, cash control) solve problems I lived through in 10 years of hospitality. Currently studying DAM, with an internship (FCT) available from June 2027.</p>
+<p>Junior software developer with experience building complete web applications, in an internship and in my own projects. Most of my work is on the backend, with TypeScript, NestJS and PostgreSQL. I have a multi-tenant shift-management SaaS in production with ~220 automated tests, and during my internship I cut ~3 hours of daily manual work with a Google Sheets ↔ Pipedrive CRM integration. I am now building an app for a client that reads invoices with the Claude API. Currently studying DAM, with an internship (FCT) available from June 2027.</p>
 
 <h2>Work experience</h2>
 <div class="entry">
@@ -38,19 +38,27 @@
   <p><b>Shift Management System</b> <span class="meta">· B2B shift-booking SaaS (in production)</span></p>
   <p class="stack">NestJS · TypeScript · Prisma · PostgreSQL (Supabase) · React 19 · Docker · Swagger · GitHub Actions</p>
   <ul>
-    <li>Built a multi-tenant SaaS with 3-role RBAC (NestJS Guards) and JWT authentication; PostgreSQL transactions with per-business advisory locks prevent double bookings under concurrency.</li>
-    <li>Ensured quality with ~220 Jest tests (unit and e2e with Supertest against a real PostgreSQL database) and a GitHub Actions CI pipeline: lint, migrations, tests and build on every PR, plus daily smoke tests against production.</li>
-    <li>Resolved 24 issues from my own security audit (GitHub Issues → PR → merge) and hardened the API with rate limiting, role-scoped queries and race-free bookings. API documented with Swagger/OpenAPI and deployed with Docker on Render + Vercel.</li>
+    <li>Access control for 3 roles and JWT authentication; PostgreSQL transactions with per-business locks stop two clients from booking the same slot.</li>
+    <li>~220 Jest and Supertest tests, CI on every pull request and 24 issues resolved from my own security audit. API documented with Swagger/OpenAPI and deployed with Docker on Render + Vercel.</li>
   </ul>
   <p>Demo: <a href="https://shift-management-livid.vercel.app">shift-management-livid.vercel.app</a> · Repository: <a href="https://github.com/NahuelArg/shift-management">github.com/NahuelArg/shift-management</a></p>
 </div>
 <div class="entry">
-  <p><b>Cash Register MVP</b> <span class="meta">· Cash-control system</span></p>
-  <p class="stack">NestJS · Prisma · MySQL · React · Zustand · TypeScript</p>
+  <p><b>Bar Costes</b> <span class="meta">· Cost control with AI invoice reading, for a client (in development)</span></p>
+  <p class="stack">Java · Spring Boot · PostgreSQL · React 19 · TypeScript · Claude API · GitHub Actions</p>
   <ul>
-    <li>Implemented cash opening/closing as atomic operations with Prisma and financial reports with SQL aggregations, with optimistic state on the frontend.</li>
+    <li>Reads invoice photos or PDFs, compares supplier prices and works out the cost per serving and per dish.</li>
+    <li>Structured output with JSON Schema, ids checked against the database and human review before anything is saved.</li>
   </ul>
-  <p>Demo: <a href="https://cash-register-mvp.vercel.app">cash-register-mvp.vercel.app</a></p>
+  <p>Built with Claude as an assistant. Repository: <a href="https://github.com/NahuelArg/bar-costes">github.com/NahuelArg/bar-costes</a></p>
+</div>
+<div class="entry">
+  <p><b>LLM chat for hotel reputation analysis</b> <span class="meta">· Technical test · 10/2025 · Gemini, n8n, JavaScript</span></p>
+  <p>Filters TripAdvisor reviews and returns an analysis with recommendations. Video: <a href="https://github.com/NahuelArg/agent_conversational">github.com/NahuelArg/agent_conversational</a></p>
+</div>
+<div class="entry">
+  <p><b>Cash Register MVP</b> <span class="meta">· Cash-control system · NestJS, Prisma, PostgreSQL, React, Zustand, TypeScript</span></p>
+  <p>Opening, closing and movements as atomic transactions; closing compares the expected balance with the actual one. Demo: <a href="https://cash-register-mvp.vercel.app">cash-register-mvp.vercel.app</a></p>
 </div>
 
 <h2>Education</h2>
@@ -60,12 +68,12 @@
 
 <h2>Skills</h2>
 <ul>
-  <li><b>Backend:</b> NestJS, Node.js, Prisma ORM, REST APIs, JWT, Swagger/OpenAPI</li>
-  <li><b>Databases:</b> PostgreSQL, MySQL, SQL</li>
-  <li><b>Frontend:</b> React, TypeScript</li>
-  <li><b>Testing &amp; DevOps:</b> Jest, Supertest, Postman, Docker, GitHub Actions (CI), Git/GitHub</li>
-  <li><b>Architecture:</b> layered architecture, SOLID, Dependency Injection</li>
+  <li><b>Backend:</b> TypeScript, Node.js, NestJS, Prisma ORM, REST APIs, JWT, Swagger/OpenAPI</li>
+  <li><b>Databases:</b> SQL, PostgreSQL, MySQL · <b>Frontend:</b> React</li>
+  <li><b>Testing &amp; deployment:</b> Jest, Supertest, Postman, Docker, GitHub Actions, Git/GitHub</li>
+  <li><b>Applied AI:</b> Claude API (structured output, image and PDF reading) and Gemini integrated in n8n</li>
   <li><b>AI-assisted development:</b> Claude for debugging, code review and test generation, reviewing and testing everything it produces</li>
+  <li><b>Learning:</b> Java and Spring Boot (DAM and the Bar Costes project)</li>
 </ul>
 
 <h2>Languages</h2>

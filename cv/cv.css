@@ -4,14 +4,14 @@
  * así el texto vive en el repo (versionable con git, con diffs legibles)
  * en vez de editar un PDF binario a mano.
  */
-@page { size: A4; margin: 11mm 12mm 10mm; }
+@page { size: A4; margin: 10mm 12mm 8mm; }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
   /* DejaVu Sans: la misma fuente que el PDF original, disponible en Linux. */
   font-family: 'DejaVu Sans', Arial, sans-serif;
-  font-size: 9.2pt;
+  font-size: 8.6pt;
   line-height: 1.25;
   color: #111;
 }

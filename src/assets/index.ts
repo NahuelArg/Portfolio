@@ -39,6 +39,8 @@ export {default as googleappsscript} from "./tech/googleappsscript.svg";
 
 //* Work Samples
 export {default as chefPortfolio} from "./work-examples/chef-portfolio.png"
+export {default as barCostes} from "./work-examples/bar-costes.png"
+export {default as hotelLlmChat} from "./work-examples/hotel-llm-chat.png"
 export {default as cashRegister} from "./work-examples/cash-register.png"
 export {default as shiftManagement} from "./work-examples/shift-management.png"
 //* Work Samples Navigator
