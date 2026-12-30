@@ -1,31 +1,28 @@
-import React, {ChangeEvent, FC, HTMLInputTypeAttribute} from 'react';
+import { ChangeEvent, FC, HTMLInputTypeAttribute } from "react";
+
+export type FieldChangeEvent = ChangeEvent<HTMLInputElement | HTMLTextAreaElement>;
 
 interface IInputProps {
     name: string;
     label: string;
     value: string;
-    placeholder: string;
     type?: HTMLInputTypeAttribute;
+    autoComplete?: string;
     isTextArea?: boolean;
-    onChange: (e: ChangeEvent<any>) => void;
+    onChange: (e: FieldChangeEvent) => void;
 }
 
-const Input: FC<IInputProps> = ({name, label, value, placeholder, type, isTextArea = false, onChange}) => {
+const FIELD_CLASS =
+    "mt-2 w-full rounded border border-muted bg-surface px-4 py-3 text-base text-text transition-colors focus:border-accent";
+
+const Input: FC<IInputProps> = ({ name, label, value, type = "text", autoComplete, isTextArea = false, onChange }) => {
+    const id = `contact-${name}`;
+    const field = { id, name, value, onChange, required: true, className: FIELD_CLASS };
     return (
-        <label htmlFor={name} className="flex flex-col">
-            <span className="text-white font-medium mb-4">{label}</span>
-            {isTextArea ? (
-                <textarea
-                    rows={7} name={name} value={value} onChange={onChange}
-                    placeholder={placeholder}
-                    className="bg-[#f3faf3] placeholder:text-[#6fb970] text-[#39803a] rounded-lg outline-none border-none font-medium"></textarea>
-            ) : (
-                <input
-                    type={type} name={name} value={value} onChange={onChange}
-                    placeholder={placeholder}
-                    className="bg-[#f3faf3] py-4 px-6 placeholder:text-[#6fb970] text-[#39803a] rounded-lg outline-none border-none font-medium"/>
-            )}
-        </label>
+        <div>
+            <label htmlFor={id} className="font-mono text-sm text-muted">{label}</label>
+            {isTextArea ? <textarea rows={6} {...field} /> : <input type={type} autoComplete={autoComplete} {...field} />}
+        </div>
     );
 };
 

@@ -1,9 +1,12 @@
 {
 "nav": {
-    "about": "About",
-    "work": "Work",
-    "contact": "Contact",
-    "projects": "Projects"
+    "label": "Sections"
+},
+"commands": {
+    "projects": "/projects",
+    "work": "/experience",
+    "about": "/about",
+    "contact": "/contact"
 },
 
 "experiences": {
@@ -37,14 +40,26 @@
     }
   },
 "projects": {
+    "barCostes": {
+      "name": "Bar Costes",
+      "highlights": ["For a client · in development", "Reads invoices with the Claude API", "Human review before saving"],
+      "description": "App for a client (a bar), in development. Reads invoice photos or PDFs with the Claude API and works out the cost per serving and per dish. Structured output with JSON Schema, ids checked against the database and human review before anything is saved. Built with Claude as an assistant."
+    },
+    "hotelLlmChat": {
+      "name": "LLM chat for hotel reputation analysis",
+      "highlights": ["2025 technical test", "Gemini + n8n"],
+      "description": "Technical test from 2025 built with Gemini and n8n. Asks which hotel, period and aspect to analyse, filters TripAdvisor reviews and returns an analysis with recommendations. The workflow is no longer active; the link opens a demo video."
+    },
     "cashRegisterSystem":
     {
       "name": "Cash Register MVP",
-      "description": "Cash-control system for small businesses. Cash opening/closing as atomic operations with Prisma, financial reports with SQL aggregations and optimistic state on the frontend with Zustand."
+      "highlights": ["Atomic transactions with Prisma", "Expected vs actual balance at closing"],
+      "description": "Cash-control system for small businesses. Opening, closing and every movement are saved as atomic transactions with Prisma, and closing compares the expected balance with the actual one."
     },
     "shiftManagementSystem":
     {
       "name": "Shift Management System",
+      "highlights": ["Multi-tenant SaaS · 3 roles · JWT", "✓ ~220 tests", "✓ CI with GitHub Actions"],
       "description": "Multi-tenant B2B booking SaaS in production. 3-role RBAC (NestJS Guards), JWT authentication and race-free bookings via PostgreSQL transactions with per-business advisory locks. ~220 Jest tests (unit + e2e against real PostgreSQL), GitHub Actions CI, a 24-issue security audit and a Swagger-documented API."
     },
     "countriesInfoApp":
@@ -58,12 +73,12 @@
     "overview": "Work Experience."
 },
 "hero": {
-    "badge": "· Junior Backend Developer ·",
+    "badge": "· Junior Software Developer · Backend & Full Stack ·",
     "welcome": "Hi, I'm",
     "name": "Nahuel Argañaraz",
-    "description": "Junior backend developer focused on NestJS, TypeScript and business integrations. Studying DAM, internship available from June 2027.",
+    "description": "Junior software developer: APIs and databases with TypeScript, NestJS and PostgreSQL, interfaces with React, and projects using generative AI. Studying DAM and learning Java and Spring Boot.",
     "downloadCv": "Download CV",
-    "pills": ["NestJS · Node.js", "PostgreSQL · Prisma", "Business Integrations", "Testing · CI"],
+    "pills": ["TypeScript · NestJS", "PostgreSQL · Prisma", "React", "Integrations · Generative AI", "Testing · CI"],
     "metric": "−3h / day of manual work eliminated in production",
     "metricLabel": "manual work\nremoved / day",
     "cta2": "View projects →"
@@ -71,15 +86,18 @@
 "about": {
     "introduction": "About Me",
     "overview": "Overview.",
-    "description": "Junior backend developer (NestJS · TypeScript · PostgreSQL), currently studying a Higher Vocational Diploma in Cross-Platform Application Development (DAM) at ILERNA with an internship (FCT) available from June 2027, in Bizkaia (Spain) or remote. During my internship at IdPartners I built a bidirectional Google Sheets ↔ Pipedrive CRM integration that removed ~3 hours of daily manual work for the sales team of an aquaculture client. My main project, Shift Management, is a multi-tenant booking SaaS in production with RBAC, JWT authentication, ~220 tests, GitHub Actions CI and a 24-issue security audit. I come from ~10 years in hospitality: my projects solve problems I lived first-hand.",
+    "description": "Junior software developer. Most of my work is on the backend, with TypeScript, NestJS and PostgreSQL, and I also build interfaces with React. During my internship at IdPartners I built a bidirectional Google Sheets ↔ Pipedrive CRM integration that removed ~3 hours of daily manual work for the sales team of an aquaculture client. My main project, Shift Management, is a multi-tenant booking SaaS in production with role-based access control, ~220 tests, GitHub Actions CI and a 24-issue security audit. I'm now building an app for a bar, in Java, Spring Boot and React, that reads invoices with the Claude API. I come from ~10 years in hospitality: my projects solve problems I lived first-hand. I'm studying a Higher Vocational Diploma in Cross-Platform Application Development (DAM) at ILERNA, with an internship (FCT) available from June 2027.",
     "languagesLabel": "Languages",
     "languages": "Spanish (native) · English B1 (EF SET 45/100: reading and listening) ·",
     "certLink": "View certificate"
 },
 "works": {
+    "code": "code",
+    "demo": "demo",
+    "video": "video",
     "mywork": "My Work",
     "projects": "Projects",
-    "description": "Projects I built end to end, from the data model to deployment. Each one includes source code and a live demo."
+    "description": "Projects I built end to end, from the data model to the interface. Each one includes the source code and, where there is one, a live demo or a video."
 },
 "contact": {
     "getintouch": "Get in touch",
@@ -88,6 +106,8 @@
     "email": "Your Email",
     "message": "Your Message",
     "button": "Send",
-    "sending": "Sending..."
+    "sending": "Sending...",
+    "success": "Thank you. I will get back to you as soon as possible.",
+    "error": "Something went wrong. Please try again."
 }
 }

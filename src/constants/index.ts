@@ -1,167 +1,89 @@
-import {
-    javascript,
-    typescript,
-    reactjs,
-    express,
-    tailwind,
-    nodejs,
-    nestjs,
-    git,
-    docker,
-    postgresql,
-    mysql,
-    swagger,
-    prisma,
-    zustand,
-    supabase,
-    githubIcon,
-    vercel,
-    render,
-    postman,
-    jwt,
-    googleappsscript,
-    cashRegister,
-    shiftManagement,
-} from "../assets";
+import { barCostes, cashRegister, hotelLlmChat, shiftManagement } from "../assets";
 import { IExperience, INavLink, IProject, ITechnology } from "../models/constants.model";
 
 export const navLinks: ReadonlyArray<INavLink> = [
-    {
-        id: "about",
-        title: "About",
-    },
-    {
-        id: "work",
-        title: "Work",
-    },
-    {
-        id: "contact",
-        title: "Contact",
-    },
-    {
-        id: "projects",
-        title: "Projects",
-    },
+    { id: "projects" },
+    { id: "work" },
+    { id: "about" },
+    { id: "contact" },
 ];
 
 export const technologies: ReadonlyArray<ITechnology> = [
     // Backend · Core
-    { id: 1,  name: "NestJS",             icon: nestjs,           category: "Backend · Core" },
-    { id: 2,  name: "Node.js",            icon: nodejs,           category: "Backend · Core" },
-    { id: 3,  name: "TypeScript",         icon: typescript,       category: "Backend · Core" },
-    { id: 4,  name: "Express",            icon: express,          category: "Backend · Core" },
-    { id: 5,  name: "JWT",                icon: jwt,              category: "Backend · Core" },
-    { id: 6,  name: "Google Apps Script", icon: googleappsscript, category: "Backend · Core" },
+    { id: 1,  name: "NestJS", category: "Backend · Core" },
+    { id: 2,  name: "Node.js", category: "Backend · Core" },
+    { id: 3,  name: "TypeScript", category: "Backend · Core" },
+    { id: 4,  name: "Express", category: "Backend · Core" },
+    { id: 5,  name: "JWT", category: "Backend · Core" },
+    { id: 6,  name: "Google Apps Script", category: "Backend · Core" },
     // Database & ORM
-    { id: 7,  name: "Prisma",      icon: prisma,      category: "Database & ORM" },
-    { id: 8,  name: "PostgreSQL",  icon: postgresql,  category: "Database & ORM" },
-    { id: 9,  name: "MySQL",       icon: mysql,       category: "Database & ORM" },
-    { id: 10, name: "Supabase",    icon: supabase,    category: "Database & ORM" },
+    { id: 7,  name: "Prisma", category: "Database & ORM" },
+    { id: 8,  name: "PostgreSQL", category: "Database & ORM" },
+    { id: 9,  name: "MySQL", category: "Database & ORM" },
+    { id: 10, name: "Supabase", category: "Database & ORM" },
     // Frontend
-    { id: 11, name: "React",        icon: reactjs,     category: "Frontend" },
-    { id: 12, name: "JavaScript",   icon: javascript,  category: "Frontend" },
-    { id: 13, name: "Tailwind CSS", icon: tailwind,    category: "Frontend" },
-    { id: 14, name: "Zustand",      icon: zustand,     category: "Frontend" },
+    { id: 11, name: "React", category: "Frontend" },
+    { id: 12, name: "JavaScript", category: "Frontend" },
+    { id: 13, name: "Tailwind CSS", category: "Frontend" },
+    { id: 14, name: "Zustand", category: "Frontend" },
     // DevOps & Tools
-    { id: 15, name: "Git",     icon: git,       category: "DevOps & Tools" },
-    { id: 16, name: "GitHub",  icon: githubIcon, category: "DevOps & Tools" },
-    { id: 17, name: "Docker",  icon: docker,    category: "DevOps & Tools" },
-    { id: 18, name: "Vercel",  icon: vercel,    category: "DevOps & Tools" },
-    { id: 20, name: "Swagger", icon: swagger,   category: "DevOps & Tools" },
-    { id: 21, name: "Postman", icon: postman,   category: "DevOps & Tools" },
-    { id: 22, name: "Render",  icon: render,    category: "DevOps & Tools" },
+    { id: 15, name: "Git", category: "DevOps & Tools" },
+    { id: 16, name: "GitHub", category: "DevOps & Tools" },
+    { id: 17, name: "Docker", category: "DevOps & Tools" },
+    { id: 18, name: "Vercel", category: "DevOps & Tools" },
+    { id: 20, name: "Swagger", category: "DevOps & Tools" },
+    { id: 21, name: "Postman", category: "DevOps & Tools" },
+    { id: 22, name: "Render", category: "DevOps & Tools" },
+    // Applied AI
+    { id: 23, name: "Claude API", category: "Applied AI" },
+    { id: 24, name: "Gemini", category: "Applied AI" },
+    { id: 25, name: "n8n", category: "Applied AI" },
+    // Learning (DAM and the Bar Costes project)
+    { id: 26, name: "Java", category: "Learning" },
+    { id: 27, name: "Spring Boot", category: "Learning" },
 ];
 
+// Display copy for experiences and projects lives in src/locales, keyed by slug.
 export const experiences: ReadonlyArray<IExperience> = [
-    {
-        slug: "idPartners",
-        id: 1,
-        title: "Backend Developer (internship)",
-        company_name: "IdPartners · On-site, Mendoza (Argentina)",
-        iconBg: "#383E56",
-        date: "Oct 2024 - Dec 2024",
-        points: [
-            "Cut ~3 hours of daily manual work for the sales team with a bidirectional Google Sheets ↔ Pipedrive CRM integration (client Aguartec, aquaculture sector).",
-            "Explored the Pipedrive REST API endpoints with Postman and automated product, price and deal sync with Google Apps Script, removing manual data entry.",
-            "Ensured data integrity during concurrent updates with validation and error handling.",
-        ],
-        metric: { value: "−3h", label: "manual work\nremoved / day" },
-    },
-    {
-        slug: "henryTA",
-        id: 2,
-        title: "Student Teaching Assistant",
-        company_name: "Henry · Argentina (part-time)",
-        iconBg: "#383E56",
-        date: "May 2024 - Nov 2024",
-        points: [
-            "Helped students from later cohorts solve problems and debug code in one-on-one and group sessions.",
-            "Explained concepts such as React components, Node.js middlewares and data modeling with Sequelize and MongoDB.",
-        ],
-    },
-    {
-        slug: "hospitality",
-        id: 3,
-        title: "Hospitality & customer service",
-        company_name: "Argentina and Spain",
-        iconBg: "#383E56",
-        date: "~10 years - Present",
-        points: [
-            "My projects (bookings, shifts, cash control) solve problems I lived first-hand in 10 years of hospitality.",
-        ],
-    },
+    { slug: "idPartners", metric: "−3h" },
+    { slug: "henryTA" },
+    { slug: "hospitality" },
 ];
 
 export const projects: ReadonlyArray<IProject> = [
     {
-        slug: "cashRegisterSystem",
-        id: 1,
-        name: "Cash Register System",
-        description: "Cash register system for small businesses with atomic transactions.",
-        tags: [
-            { id: 1, name: "react", color: "blue-text-gradient" },
-            { id: 2, name: "typescript", color: "text-blue-700" },
-            { id: 3, name: "nestjs", color: "text-pink-500" },
-            { id: 4, name: "mysql", color: "text-blue-500" },
-            { id: 5, name: "prisma", color: "text-green-600" },
-            { id: 6, name: "zustand", color: "text-purple-500" },
-        ],
-        image: cashRegister,
-        source_code_link: 'https://github.com/NahuelArg/cash-register-mvp',
-        app_link: "https://cash-register-mvp.vercel.app"
+        slug: "shiftManagementSystem",
+        tags: ["nestjs", "prisma", "postgresql", "react", "typescript", "jwt", "jest", "github-actions"],
+        image: { src: shiftManagement, width: 1920, height: 1020 },
+        source_code_link: "https://github.com/NahuelArg/shift-management",
+        app_link: "https://shift-management-livid.vercel.app",
     },
     {
-        slug: "shiftManagementSystem",
-        id: 2,
-        name: "Shift Management System",
-        description: "Multi-tenant booking SaaS with conflict detection, RBAC, ~220 tests and CI.",
-        tags: [
-            { id: 1, name: "nestjs", color: "text-pink-500" },
-            { id: 2, name: "prisma", color: "text-green-600" },
-            { id: 3, name: "postgresql", color: "text-blue-500" },
-            { id: 4, name: "react", color: "blue-text-gradient" },
-            { id: 5, name: "typescript", color: "text-blue-700" },
-            { id: 6, name: "jwt", color: "text-yellow-500" },
-            { id: 7, name: "jest", color: "text-red-400" },
-            { id: 8, name: "github-actions", color: "text-gray-300" },
-        ],
-        image: shiftManagement,
-        source_code_link: "https://github.com/NahuelArg/shift-management",
-        app_link: "https://shift-management-livid.vercel.app"
+        slug: "barCostes",
+        tags: ["java", "spring-boot", "postgresql", "react", "typescript", "claude-api"],
+        image: { src: barCostes, width: 900, height: 562 },
+        source_code_link: "https://github.com/NahuelArg/bar-costes",
+    },
+    {
+        slug: "hotelLlmChat",
+        tags: ["gemini", "n8n", "javascript", "google-sheets"],
+        image: { src: hotelLlmChat, width: 600, height: 430 },
+        source_code_link: "https://github.com/NahuelArg/agent_conversational",
+        video_link: "https://github.com/NahuelArg/agent_conversational/blob/main/demo-agente-hoteles.mp4",
+    },
+    {
+        slug: "cashRegisterSystem",
+        tags: ["react", "typescript", "nestjs", "postgresql", "prisma", "zustand"],
+        image: { src: cashRegister, width: 1895, height: 861 },
+        source_code_link: "https://github.com/NahuelArg/cash-register-mvp",
+        app_link: "https://cash-register-mvp.vercel.app",
     },
     // Countries Info App - uncomment when screenshot is available
+    // (its locale entry also needs a `highlights` list)
     // {
-    //     id: 4,
-    //     name: "Countries Info App",
-    //     description: "Express.js backend as proxy/aggregator for external APIs with Chart.js visualization.",
-    //     tags: [
-    //         { id: 1, name: "express", color: "text-gray-400" },
-    //         { id: 2, name: "react", color: "blue-text-gradient" },
-    //         { id: 3, name: "javascript", color: "text-yellow-500" },
-    //         { id: 4, name: "chart.js", color: "text-pink-500" },
-    //     ],
-    //     image: countriesInfo,
+    //     slug: "countriesInfoApp",
+    //     tags: ["express", "react", "javascript", "chart.js"],
+    //     image: { src: countriesInfo, width: 0, height: 0 },
     //     source_code_link: "https://github.com/NahuelArg/Countries",
-    //     app_link: ""
     // },
 ];
