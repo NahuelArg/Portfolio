@@ -13,9 +13,14 @@ describe("Works", () => {
     it("leads with Shift Management and shows its evidence", () => {
         render(<Works />);
         const region = screen.getByRole("region", { name: "Proyectos" });
-        const [first] = within(region).getAllByRole("heading", { level: 3 });
-        expect(first).toHaveTextContent("Sistema de Gestión de Turnos");
-        expect(region).toHaveTextContent("SaaS multi-tenant · RBAC · JWT");
+        const names = within(region).getAllByRole("heading", { level: 3 }).map(h => h.textContent);
+        expect(names).toEqual([
+            "●Sistema de Gestión de Turnos",
+            "●Bar Costes",
+            "●Chat con LLM para analizar la reputación de hoteles",
+            "●Cash Register MVP",
+        ]);
+        expect(region).toHaveTextContent("SaaS multiempresa · 3 roles · JWT");
         expect(region).toHaveTextContent("✓ CI con GitHub Actions");
     });
 
@@ -32,13 +37,26 @@ describe("Works", () => {
     });
 });
 
+describe("Works without a live demo", () => {
+    it("offers only the code for Bar Costes and a video for the hotel chat", () => {
+        render(<Works />);
+        const hotel = "Chat con LLM para analizar la reputación de hoteles";
+        expect(screen.getByRole("link", { name: "código: Bar Costes" }))
+            .toHaveAttribute("href", "https://github.com/NahuelArg/bar-costes");
+        expect(screen.queryByRole("link", { name: "demo: Bar Costes" })).toBeNull();
+        expect(screen.getByRole("link", { name: `vídeo: ${hotel}` }))
+            .toHaveAttribute("href", "https://github.com/NahuelArg/agent_conversational/blob/main/demo-agente-hoteles.mp4");
+        expect(screen.queryByRole("link", { name: `demo: ${hotel}` })).toBeNull();
+    });
+});
+
 describe("Experience", () => {
     it("lists every job with the headline metric", () => {
         render(<Experience />);
         expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(3);
         for (const name of [
-            "Backend Developer (prácticas)",
-            "Student Teaching Assistant",
+            "Desarrollador Backend (prácticas)",
+            "Asistente de enseñanza",
             "Hostelería y atención al cliente",
         ]) expect(screen.getByRole("heading", { level: 3, name })).toBeInTheDocument();
         expect(screen.getByText("−3h")).toBeInTheDocument();
@@ -48,9 +66,11 @@ describe("Experience", () => {
 describe("About", () => {
     it("groups the stack and links the English certificate", () => {
         render(<About />);
-        for (const category of ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools"]) {
+        for (const category of ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools", "Applied AI", "Learning"]) {
             expect(screen.getByText(category)).toBeInTheDocument();
         }
+        expect(screen.getByText("Claude API · Gemini · n8n")).toBeInTheDocument();
+        expect(screen.getByText("Java · Spring Boot")).toBeInTheDocument();
         expect(screen.getByRole("link", { name: "Ver certificado" }))
             .toHaveAttribute("href", "https://cert.efset.org/en/GvvoUw");
     });

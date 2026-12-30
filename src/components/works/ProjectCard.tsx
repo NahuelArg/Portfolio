@@ -13,6 +13,7 @@ const ProjectCard: FC<IProjectCardProps> = ({ project }) => {
     const links = [
         { label: t("works.code"), href: project.source_code_link },
         { label: t("works.demo"), href: project.app_link },
+        { label: t("works.video"), href: project.video_link },
     ];
 
     return (

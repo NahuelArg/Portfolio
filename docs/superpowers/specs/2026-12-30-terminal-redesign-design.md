@@ -32,3 +32,6 @@ Terminal interactiva, tema claro, cambios en `cv/` o en los PDF, y copiar la mar
 - `<html lang>` sigue al idioma elegido.
 - Se quitan las dependencias que este cambio deja sin uso: `framer-motion`, `react-parallax-tilt`, `react-vertical-timeline-component` y sus tipos. `three`, `drei`, `fiber` y `maath` ya estaban sin uso y quedan fuera de este trabajo.
 - Se añade Vitest con Testing Library, porque el repo no tiene tests.
+
+## Ampliación: contenido de la búsqueda laboral
+Se une la rama `claude/project-thread-bils6o` (perfil acordado, Bar Costes, chat de hoteles, IA aplicada y CV nuevos). Orden de proyectos, igual que en el CV: Shift Management, Bar Costes, chat de hoteles y Cash Register. Los proyectos sin demo muestran solo el código, o un vídeo si lo hay.

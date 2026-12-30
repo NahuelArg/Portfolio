@@ -28,6 +28,7 @@ export interface IProject {
     image: { src: string; width: number; height: number };
     source_code_link?: string;
     app_link?: string;
+    video_link?: string;
 }
 
 /** Shape of `projects.<slug>` in the locale files. */

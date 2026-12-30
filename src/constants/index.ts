@@ -1,4 +1,4 @@
-import { cashRegister, shiftManagement } from "../assets";
+import { barCostes, cashRegister, hotelLlmChat, shiftManagement } from "../assets";
 import { IExperience, INavLink, IProject, ITechnology } from "../models/constants.model";
 
 export const navLinks: ReadonlyArray<INavLink> = [
@@ -34,6 +34,13 @@ export const technologies: ReadonlyArray<ITechnology> = [
     { id: 20, name: "Swagger", category: "DevOps & Tools" },
     { id: 21, name: "Postman", category: "DevOps & Tools" },
     { id: 22, name: "Render", category: "DevOps & Tools" },
+    // Applied AI
+    { id: 23, name: "Claude API", category: "Applied AI" },
+    { id: 24, name: "Gemini", category: "Applied AI" },
+    { id: 25, name: "n8n", category: "Applied AI" },
+    // Learning (DAM and the Bar Costes project)
+    { id: 26, name: "Java", category: "Learning" },
+    { id: 27, name: "Spring Boot", category: "Learning" },
 ];
 
 // Display copy for experiences and projects lives in src/locales, keyed by slug.
@@ -52,8 +59,21 @@ export const projects: ReadonlyArray<IProject> = [
         app_link: "https://shift-management-livid.vercel.app",
     },
     {
+        slug: "barCostes",
+        tags: ["java", "spring-boot", "postgresql", "react", "typescript", "claude-api"],
+        image: { src: barCostes, width: 900, height: 562 },
+        source_code_link: "https://github.com/NahuelArg/bar-costes",
+    },
+    {
+        slug: "hotelLlmChat",
+        tags: ["gemini", "n8n", "javascript", "google-sheets"],
+        image: { src: hotelLlmChat, width: 600, height: 430 },
+        source_code_link: "https://github.com/NahuelArg/agent_conversational",
+        video_link: "https://github.com/NahuelArg/agent_conversational/blob/main/demo-agente-hoteles.mp4",
+    },
+    {
         slug: "cashRegisterSystem",
-        tags: ["react", "typescript", "nestjs", "mysql", "prisma", "zustand"],
+        tags: ["react", "typescript", "nestjs", "postgresql", "prisma", "zustand"],
         image: { src: cashRegister, width: 1895, height: 861 },
         source_code_link: "https://github.com/NahuelArg/cash-register-mvp",
         app_link: "https://cash-register-mvp.vercel.app",

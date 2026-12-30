@@ -3,7 +3,7 @@ import { technologies } from "../../constants";
 import OutputLine from "../terminal/OutputLine";
 import TerminalSection from "../terminal/TerminalSection";
 
-const CATEGORIES = ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools"];
+const CATEGORIES = ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools", "Applied AI", "Learning"];
 
 const About = () => {
     const { t } = useTranslation();

@@ -14,7 +14,7 @@
 },
 "experiences": {
   "idPartners": {
-      "title": "Backend Developer (prácticas)",
+      "title": "Desarrollador Backend (prácticas)",
       "company_name": "IdPartners · Presencial, Mendoza (Argentina)",
       "date": "Oct 2024 - Dic 2024",
       "metricLabel": "trabajo manual\neliminado / día",
@@ -25,7 +25,7 @@
       ]
     },
   "henryTA": {
-      "title": "Student Teaching Assistant",
+      "title": "Asistente de enseñanza",
       "company_name": "Henry · Argentina (media jornada)",
       "date": "May 2024 - Nov 2024",
       "points": [
@@ -43,15 +43,25 @@
     }
   },
 "projects": {
+    "barCostes": {
+      "name": "Bar Costes",
+      "highlights": ["Para un cliente · en desarrollo", "Lee facturas con la API de Claude", "Revisión humana antes de guardar"],
+      "description": "Aplicación para un cliente (un bar), en desarrollo. Lee facturas en foto o PDF con la API de Claude y calcula el coste por ración y por plato. Salida estructurada con JSON Schema, identificadores comprobados contra la base de datos y revisión humana antes de guardar. Desarrollada con Claude como asistente."
+    },
+    "hotelLlmChat": {
+      "name": "Chat con LLM para analizar la reputación de hoteles",
+      "highlights": ["Prueba técnica de 2025", "Gemini + n8n"],
+      "description": "Prueba técnica de 2025 hecha con Gemini y n8n. Pregunta qué hotel, periodo y aspecto analizar, filtra opiniones de TripAdvisor y devuelve un análisis con recomendaciones. El flujo ya no está activo; el enlace lleva a un vídeo de demostración."
+    },
     "cashRegisterSystem": {
       "name": "Cash Register MVP",
-      "highlights": ["Operaciones atómicas con Prisma", "Reportes con agregaciones SQL"],
-      "description": "Sistema de control de caja para pequeños negocios. Apertura/cierre de caja como operaciones atómicas con Prisma, reportes financieros con agregaciones SQL y estado optimista en frontend con Zustand."
+      "highlights": ["Transacciones atómicas con Prisma", "Saldo esperado frente al real en el cierre"],
+      "description": "Sistema de control de caja para pequeños negocios. La apertura, el cierre y cada movimiento se guardan como transacciones atómicas con Prisma, y el cierre compara el saldo esperado con el real."
     },
     "shiftManagementSystem": {
       "name": "Sistema de Gestión de Turnos",
-      "highlights": ["SaaS multi-tenant · RBAC · JWT", "✓ ~220 tests", "✓ CI con GitHub Actions"],
-      "description": "SaaS B2B multi-tenant de reservas en producción. RBAC de 3 roles (Guards de NestJS), autenticación JWT y reservas sin race conditions mediante transacciones de PostgreSQL con advisory locks por negocio. ~220 tests en Jest (unitarios + e2e contra PostgreSQL real), CI con GitHub Actions, auditoría de seguridad de 24 issues y API documentada con Swagger."
+      "highlights": ["SaaS multiempresa · 3 roles · JWT", "✓ ~220 pruebas", "✓ CI con GitHub Actions"],
+      "description": "SaaS B2B multiempresa de reservas en producción. Control de acceso para 3 roles, autenticación JWT y transacciones de PostgreSQL con bloqueos por negocio que impiden las reservas duplicadas. ~220 pruebas en Jest, integración continua con GitHub Actions, auditoría de seguridad de 24 incidencias y API documentada con Swagger."
     },
     "countriesInfoApp": {
       "name": "Countries Info App",
@@ -59,12 +69,12 @@
     }
 },
 "hero": {
-    "badge": "· Backend Developer Junior ·",
+    "badge": "· Desarrollador de Software Junior · Backend y Full Stack ·",
     "welcome": "¡Hola, soy",
     "name": "Nahuel Argañaraz",
-    "description": "Desarrollador backend junior con foco en NestJS, TypeScript e integraciones empresariales. Cursando DAM, con prácticas FCT a partir de junio de 2027.",
+    "description": "Desarrollador de software junior: API y bases de datos con TypeScript, NestJS y PostgreSQL, interfaces con React y proyectos con IA generativa. Curso DAM y aprendo Java y Spring Boot.",
     "downloadCv": "Descargar CV",
-    "pills": ["NestJS · Node.js", "PostgreSQL · Prisma", "Integraciones de negocio", "Testing · CI"],
+    "pills": ["TypeScript · NestJS", "PostgreSQL · Prisma", "React", "Integraciones · IA generativa", "Pruebas · CI"],
     "metric": "−3h / día de trabajo manual eliminado en producción",
     "metricLabel": "trabajo manual\neliminado / día",
     "cta2": "Ver proyectos →"
@@ -72,7 +82,7 @@
 "about": {
     "introduction": "Sobre mí",
     "overview": "Descripción general.",
-    "description": "Desarrollador backend junior (NestJS · TypeScript · PostgreSQL). Cursando DAM en ILERNA, con prácticas FCT a partir de junio de 2027 (Bizkaia o remoto). En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, Shift Management, es un SaaS multi-tenant de reservas en producción con RBAC, autenticación JWT, ~220 tests, CI con GitHub Actions y una auditoría de seguridad de 24 issues. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano.",
+    "description": "Desarrollador de software junior. Donde más he trabajado es en el backend, con TypeScript, NestJS y PostgreSQL, y también hago interfaces con React. En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, Shift Management, es un SaaS multiempresa de reservas en producción con control de acceso por roles, ~220 pruebas, integración continua y una auditoría de seguridad de 24 incidencias. Ahora desarrollo para un bar una aplicación en Java, Spring Boot y React que lee facturas con la API de Claude. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano. Curso DAM en ILERNA, con prácticas FCT a partir de junio de 2027.",
     "languagesLabel": "Idiomas",
     "languages": "Español nativo · Inglés B1 (EF SET 45/100: lectura y comprensión auditiva) ·",
     "certLink": "Ver certificado"
@@ -80,9 +90,10 @@
 "works": {
     "code": "código",
     "demo": "demo",
+    "video": "vídeo",
     "mywork": "Mis proyectos",
     "projects": "Proyectos",
-    "description": "Proyectos que construí de punta a punta, del modelo de datos al despliegue. Cada uno incluye código fuente y demo en vivo."
+    "description": "Proyectos que construí de punta a punta, del modelo de datos a la interfaz. Cada uno incluye el código y, cuando la hay, una demo en vivo o un vídeo."
 },
 "contact": {
     "getintouch": "Ponte en contacto",
