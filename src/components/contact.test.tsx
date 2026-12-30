@@ -40,6 +40,18 @@ describe("Contact", () => {
         expect(screen.getByLabelText("Tu mensaje")).toHaveValue("Hola");
     });
 
+    it("handles EmailJS throwing synchronously and logs the cause", async () => {
+        const log = vi.spyOn(console, "error").mockImplementation(() => undefined);
+        const cause = "The public key is required";
+        send.mockImplementation(() => { throw cause; });
+        render(<Contact />);
+        await fillAndSubmit();
+
+        expect(await screen.findByRole("alert")).toBeInTheDocument();
+        expect(log).toHaveBeenCalledWith("Contact form failed:", cause);
+        log.mockRestore();
+    });
+
     it("ignores a second submit while the first is in flight", async () => {
         send.mockReturnValue(new Promise(() => undefined));
         render(<Contact />);

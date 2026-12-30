@@ -42,7 +42,8 @@ const Contact = () => {
             );
             setForm(EMPTY_FORM);
             setSubmitState("success");
-        } catch {
+        } catch (error) {
+            console.error("Contact form failed:", error);
             setSubmitState("error");
         }
     };

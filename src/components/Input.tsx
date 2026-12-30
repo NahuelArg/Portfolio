@@ -13,7 +13,7 @@ interface IInputProps {
 }
 
 const FIELD_CLASS =
-    "mt-2 w-full rounded border border-line bg-surface px-4 py-3 text-base text-text transition-colors focus:border-accent";
+    "mt-2 w-full rounded border border-muted bg-surface px-4 py-3 text-base text-text transition-colors focus:border-accent";
 
 const Input: FC<IInputProps> = ({ name, label, value, type = "text", autoComplete, isTextArea = false, onChange }) => {
     const id = `contact-${name}`;
