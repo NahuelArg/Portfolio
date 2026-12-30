@@ -87,6 +87,14 @@
     "introduction": "About Me",
     "overview": "Overview.",
     "description": "Junior software developer. Most of my work is on the backend, with TypeScript, NestJS and PostgreSQL, and I also build interfaces with React. During my internship at IdPartners I built a bidirectional Google Sheets ↔ Pipedrive CRM integration that removed ~3 hours of daily manual work for the sales team of an aquaculture client. My main project, Shift Management, is a multi-tenant booking SaaS in production with role-based access control, ~220 tests, GitHub Actions CI and a 24-issue security audit. I'm now building an app for a bar, in Java, Spring Boot and React, that reads invoices with the Claude API. I come from ~10 years in hospitality: my projects solve problems I lived first-hand. I'm studying a Higher Vocational Diploma in Cross-Platform Application Development (DAM) at ILERNA, with an internship (FCT) available from June 2027.",
+    "techCategories": {
+        "server": "Backend · Core",
+        "database": "Database & ORM",
+        "interface": "Frontend",
+        "tools": "DevOps & Tools",
+        "ai": "Applied AI",
+        "learning": "Learning"
+    },
     "languagesLabel": "Languages",
     "languages": "Spanish (native) · English B1 (EF SET 45/100: reading and listening) ·",
     "certLink": "View certificate"

@@ -9,38 +9,38 @@ export const navLinks: ReadonlyArray<INavLink> = [
 ];
 
 export const technologies: ReadonlyArray<ITechnology> = [
-    // Backend · Core
-    { id: 1,  name: "NestJS", category: "Backend · Core" },
-    { id: 2,  name: "Node.js", category: "Backend · Core" },
-    { id: 3,  name: "TypeScript", category: "Backend · Core" },
-    { id: 4,  name: "Express", category: "Backend · Core" },
-    { id: 5,  name: "JWT", category: "Backend · Core" },
-    { id: 6,  name: "Google Apps Script", category: "Backend · Core" },
+    // Server
+    { id: 1,  name: "NestJS", category: "server" },
+    { id: 2,  name: "Node.js", category: "server" },
+    { id: 3,  name: "TypeScript", category: "server" },
+    { id: 4,  name: "Express", category: "server" },
+    { id: 5,  name: "JWT", category: "server" },
+    { id: 6,  name: "Google Apps Script", category: "server" },
     // Database & ORM
-    { id: 7,  name: "Prisma", category: "Database & ORM" },
-    { id: 8,  name: "PostgreSQL", category: "Database & ORM" },
-    { id: 9,  name: "MySQL", category: "Database & ORM" },
-    { id: 10, name: "Supabase", category: "Database & ORM" },
+    { id: 7,  name: "Prisma", category: "database" },
+    { id: 8,  name: "PostgreSQL", category: "database" },
+    { id: 9,  name: "MySQL", category: "database" },
+    { id: 10, name: "Supabase", category: "database" },
     // Frontend
-    { id: 11, name: "React", category: "Frontend" },
-    { id: 12, name: "JavaScript", category: "Frontend" },
-    { id: 13, name: "Tailwind CSS", category: "Frontend" },
-    { id: 14, name: "Zustand", category: "Frontend" },
+    { id: 11, name: "React", category: "interface" },
+    { id: 12, name: "JavaScript", category: "interface" },
+    { id: 13, name: "Tailwind CSS", category: "interface" },
+    { id: 14, name: "Zustand", category: "interface" },
     // DevOps & Tools
-    { id: 15, name: "Git", category: "DevOps & Tools" },
-    { id: 16, name: "GitHub", category: "DevOps & Tools" },
-    { id: 17, name: "Docker", category: "DevOps & Tools" },
-    { id: 18, name: "Vercel", category: "DevOps & Tools" },
-    { id: 20, name: "Swagger", category: "DevOps & Tools" },
-    { id: 21, name: "Postman", category: "DevOps & Tools" },
-    { id: 22, name: "Render", category: "DevOps & Tools" },
+    { id: 15, name: "Git", category: "tools" },
+    { id: 16, name: "GitHub", category: "tools" },
+    { id: 17, name: "Docker", category: "tools" },
+    { id: 18, name: "Vercel", category: "tools" },
+    { id: 20, name: "Swagger", category: "tools" },
+    { id: 21, name: "Postman", category: "tools" },
+    { id: 22, name: "Render", category: "tools" },
     // Applied AI
-    { id: 23, name: "Claude API", category: "Applied AI" },
-    { id: 24, name: "Gemini", category: "Applied AI" },
-    { id: 25, name: "n8n", category: "Applied AI" },
+    { id: 23, name: "Claude", category: "ai" },
+    { id: 24, name: "Gemini", category: "ai" },
+    { id: 25, name: "n8n", category: "ai" },
     // Learning (DAM and the Bar Costes project)
-    { id: 26, name: "Java", category: "Learning" },
-    { id: 27, name: "Spring Boot", category: "Learning" },
+    { id: 26, name: "Java", category: "learning" },
+    { id: 27, name: "Spring Boot", category: "learning" },
 ];
 
 // Display copy for experiences and projects lives in src/locales, keyed by slug.

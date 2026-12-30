@@ -20,7 +20,7 @@
       "metricLabel": "trabajo manual\neliminado / día",
       "points": [
         "Reduje ~3 h diarias de trabajo manual del equipo de ventas con una integración bidireccional Google Sheets ↔ Pipedrive CRM (cliente Aguartec, sector acuicultura).",
-        "Exploré los endpoints de la API REST de Pipedrive con Postman y automaticé con Google Apps Script la sincronización de productos, precios y deals, eliminando la entrada manual de datos.",
+        "Exploré la API REST de Pipedrive con Postman y automaticé con Google Apps Script la sincronización de productos, precios y oportunidades de venta, eliminando la entrada manual de datos.",
         "Garanticé la integridad de los datos en actualizaciones concurrentes con validación y manejo de errores."
       ]
     },
@@ -29,8 +29,8 @@
       "company_name": "Henry · Argentina (media jornada)",
       "date": "2024",
       "points": [
-        "Resolví dudas y hice debugging con alumnos de cohortes posteriores en sesiones individuales y grupales.",
-        "Expliqué conceptos como componentes de React, middlewares en Node.js y modelado de datos con Sequelize y MongoDB."
+        "Resolví dudas y depuré código con alumnos de promociones posteriores en sesiones individuales y grupales.",
+        "Expliqué conceptos como componentes de React, funciones intermedias en Node.js y modelado de datos con Sequelize y MongoDB."
       ]
     },
   "hospitality": {
@@ -60,12 +60,12 @@
     },
     "shiftManagementSystem": {
       "name": "Sistema de Gestión de Turnos",
-      "highlights": ["SaaS multiempresa · 3 roles · JWT", "✓ ~220 pruebas", "✓ CI con GitHub Actions"],
-      "description": "SaaS B2B multiempresa de reservas en producción. Control de acceso para 3 roles, autenticación JWT y transacciones de PostgreSQL con bloqueos por negocio que impiden las reservas duplicadas. ~220 pruebas en Jest, integración continua con GitHub Actions, auditoría de seguridad de 24 incidencias y API documentada con Swagger."
+      "highlights": ["Aplicación multiempresa · 3 roles · JWT", "✓ ~220 pruebas", "✓ Integración continua con GitHub Actions"],
+      "description": "Aplicación web de reservas para empresas, multiempresa y en producción. Control de acceso para 3 roles, autenticación JWT y transacciones de PostgreSQL con bloqueos por negocio que impiden las reservas duplicadas. ~220 pruebas en Jest, integración continua con GitHub Actions, auditoría de seguridad de 24 incidencias y API documentada con Swagger."
     },
     "countriesInfoApp": {
       "name": "Countries Info App",
-      "description": "Backend Express.js como proxy/aggregator de APIs externas (Nager.Date, CountriesNow) con sistema de fallbacks. Visualización interactiva de datos demográficos de 200+ países con Chart.js y paginación eficiente."
+      "description": "Servidor en Express.js que reúne varias API externas (Nager.Date, CountriesNow), con fuentes alternativas si alguna falla. Visualización interactiva de datos demográficos de 200+ países con Chart.js y paginación eficiente."
     }
 },
 "hero": {
@@ -74,7 +74,7 @@
     "name": "Nahuel Argañaraz",
     "description": "Desarrollador de software junior: API y bases de datos con TypeScript, NestJS y PostgreSQL, interfaces con React y proyectos con IA generativa. Curso DAM y aprendo Java y Spring Boot.",
     "downloadCv": "Descargar CV",
-    "pills": ["TypeScript · NestJS", "PostgreSQL · Prisma", "React", "Integraciones · IA generativa", "Pruebas · CI"],
+    "pills": ["TypeScript · NestJS", "PostgreSQL · Prisma", "React", "Integraciones · IA generativa", "Pruebas · Integración continua"],
     "metric": "−3h / día de trabajo manual eliminado en producción",
     "metricLabel": "trabajo manual\neliminado / día",
     "cta2": "Ver proyectos →"
@@ -82,18 +82,26 @@
 "about": {
     "introduction": "Sobre mí",
     "overview": "Descripción general.",
-    "description": "Desarrollador de software junior. Donde más he trabajado es en el backend, con TypeScript, NestJS y PostgreSQL, y también hago interfaces con React. En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, Shift Management, es un SaaS multiempresa de reservas en producción con control de acceso por roles, ~220 pruebas, integración continua y una auditoría de seguridad de 24 incidencias. Ahora desarrollo para un bar una aplicación en Java, Spring Boot y React que lee facturas con la API de Claude. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano. Curso DAM en ILERNA, con prácticas FCT a partir de junio de 2027.",
+    "description": "Desarrollador de software junior. Donde más he trabajado es en la parte del servidor, con TypeScript, NestJS y PostgreSQL, y también hago interfaces con React. En mis prácticas en IdPartners construí una integración bidireccional Google Sheets ↔ Pipedrive CRM que eliminó ~3 h diarias de trabajo manual al equipo comercial de un cliente del sector acuícola. Mi proyecto principal, el Sistema de Gestión de Turnos, es una aplicación web multiempresa de reservas en producción con control de acceso por roles, ~220 pruebas, integración continua y una auditoría de seguridad de 24 incidencias. Ahora desarrollo para un bar una aplicación en Java, Spring Boot y React que lee facturas con la API de Claude. Vengo de ~10 años en hostelería: mis proyectos resuelven problemas que viví de primera mano. Curso DAM en ILERNA, con prácticas FCT a partir de junio de 2027.",
+    "techCategories": {
+        "server": "Servidor",
+        "database": "Bases de datos",
+        "interface": "Interfaz",
+        "tools": "Herramientas y despliegue",
+        "ai": "IA aplicada",
+        "learning": "En aprendizaje"
+    },
     "languagesLabel": "Idiomas",
     "languages": "Español nativo · Inglés B1 (EF SET 45/100: lectura y comprensión auditiva) ·",
     "certLink": "Ver certificado"
 },
 "works": {
     "code": "código",
-    "demo": "demo",
+    "demo": "aplicación",
     "video": "vídeo",
     "mywork": "Mis proyectos",
     "projects": "Proyectos",
-    "description": "Proyectos que construí de punta a punta, del modelo de datos a la interfaz. Cada uno incluye el código y, cuando la hay, una demo en vivo o un vídeo."
+    "description": "Proyectos que construí de punta a punta, del modelo de datos a la interfaz. Cada uno incluye el código y, cuando la hay, la aplicación en línea o un vídeo."
 },
 "contact": {
     "getintouch": "Ponte en contacto",
