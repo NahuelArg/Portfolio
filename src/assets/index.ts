@@ -37,6 +37,12 @@ export {default as postman} from "./tech/postman.svg";
 export {default as jwt} from "./tech/jwt.svg";
 export {default as googleappsscript} from "./tech/googleappsscript.svg";
 
+export {default as java} from "./tech/java.svg";
+export {default as spring} from "./tech/spring.svg";
+export {default as claude} from "./tech/claude.svg";
+export {default as gemini} from "./tech/gemini.svg";
+export {default as n8n} from "./tech/n8n.svg";
+
 //* Work Samples
 export {default as chefPortfolio} from "./work-examples/chef-portfolio.png"
 export {default as barCostes} from "./work-examples/bar-costes.png"

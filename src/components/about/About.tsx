@@ -39,7 +39,7 @@ const About = () => {
                 className="mt-16"
             >
                 {(() => {
-                    const categories = ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools"];
+                    const categories = ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools", "Applied AI", "Learning"];
                     return categories.map(cat => {
                         const techs = technologies.filter(t => t.category === cat);
                         return (

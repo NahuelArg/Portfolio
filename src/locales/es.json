@@ -65,7 +65,7 @@
     "badge": "· Desarrollador de Software Junior · Backend y Full Stack ·",
     "welcome": "¡Hola, soy",
     "name": "Nahuel Argañaraz",
-    "description": "Desarrollador de software junior: API y bases de datos con TypeScript, NestJS y PostgreSQL, interfaces con React y proyectos con IA generativa. Curso DAM.",
+    "description": "Desarrollador de software junior: API y bases de datos con TypeScript, NestJS y PostgreSQL, interfaces con React y proyectos con IA generativa. Curso DAM y aprendo Java y Spring Boot.",
     "downloadCv": "Descargar CV",
     "pills": ["TypeScript · NestJS", "PostgreSQL · Prisma", "React", "Integraciones · IA generativa", "Pruebas · CI"],
     "metric": "−3h / día de trabajo manual eliminado en producción",

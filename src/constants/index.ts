@@ -20,6 +20,11 @@ import {
     postman,
     jwt,
     googleappsscript,
+    java,
+    spring,
+    claude,
+    gemini,
+    n8n,
     barCostes,
     hotelLlmChat,
     cashRegister,
@@ -72,6 +77,13 @@ export const technologies: ReadonlyArray<ITechnology> = [
     { id: 20, name: "Swagger", icon: swagger,   category: "DevOps & Tools" },
     { id: 21, name: "Postman", icon: postman,   category: "DevOps & Tools" },
     { id: 22, name: "Render",  icon: render,    category: "DevOps & Tools" },
+    // Applied AI
+    { id: 23, name: "Claude API", icon: claude, category: "Applied AI" },
+    { id: 24, name: "Gemini",     icon: gemini, category: "Applied AI" },
+    { id: 25, name: "n8n",        icon: n8n,    category: "Applied AI" },
+    // Learning (DAM and the Bar Costes project)
+    { id: 26, name: "Java",        icon: java,   category: "Learning" },
+    { id: 27, name: "Spring Boot", icon: spring, category: "Learning" },
 ];
 
 export const experiences: ReadonlyArray<IExperience> = [
