@@ -1,9 +1,12 @@
 {
 "nav": {
-    "about": "About",
-    "work": "Work",
-    "contact": "Contact",
-    "projects": "Projects"
+    "label": "Sections"
+},
+"commands": {
+    "projects": "/projects",
+    "work": "/experience",
+    "about": "/about",
+    "contact": "/contact"
 },
 
 "experiences": {

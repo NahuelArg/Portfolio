@@ -1,9 +1,12 @@
 {
 "nav": {
-    "about": "Sobre mí",
-    "work": "Trabajo",
-    "contact": "Contacto",
-    "projects": "Proyectos"
+    "label": "Secciones"
+},
+"commands": {
+    "projects": "/proyectos",
+    "work": "/experiencia",
+    "about": "/sobre-mi",
+    "contact": "/contacto"
 },
 "experienceSection": {
     "introduction": "Lo que he hecho hasta ahora",

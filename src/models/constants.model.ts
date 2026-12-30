@@ -1,7 +1,6 @@
 
 export interface INavLink {
-    id: string;
-    title: string;
+    id: "projects" | "work" | "about" | "contact";
 }
 export interface IService {
     id: number;

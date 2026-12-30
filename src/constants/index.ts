@@ -26,22 +26,10 @@ import {
 import { IExperience, INavLink, IProject, ITechnology } from "../models/constants.model";
 
 export const navLinks: ReadonlyArray<INavLink> = [
-    {
-        id: "about",
-        title: "About",
-    },
-    {
-        id: "work",
-        title: "Work",
-    },
-    {
-        id: "contact",
-        title: "Contact",
-    },
-    {
-        id: "projects",
-        title: "Projects",
-    },
+    { id: "projects" },
+    { id: "work" },
+    { id: "about" },
+    { id: "contact" },
 ];
 
 export const technologies: ReadonlyArray<ITechnology> = [

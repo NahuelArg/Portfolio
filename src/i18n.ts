@@ -8,6 +8,11 @@ const resources = {
   es: { translation: es }
 };
 
+// Registered before init so it also runs for the initial language
+i18n.on('languageChanged', (lng) => {
+  document.documentElement.lang = lng;
+});
+
 i18n
   .use(initReactI18next)
   .init({
