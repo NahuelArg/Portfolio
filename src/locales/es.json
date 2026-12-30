@@ -27,7 +27,7 @@
   "henryTA": {
       "title": "Asistente de enseñanza",
       "company_name": "Henry · Argentina (media jornada)",
-      "date": "May 2024 - Nov 2024",
+      "date": "2024",
       "points": [
         "Resolví dudas y hice debugging con alumnos de cohortes posteriores en sesiones individuales y grupales.",
         "Expliqué conceptos como componentes de React, middlewares en Node.js y modelado de datos con Sequelize y MongoDB."
