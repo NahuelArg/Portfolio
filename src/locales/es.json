@@ -91,6 +91,8 @@
     "email": "Tu correo electrónico",
     "message": "Tu mensaje",
     "button": "Enviar",
-    "sending": "Enviando..."
+    "sending": "Enviando...",
+    "success": "Gracias. Te responderé lo antes posible.",
+    "error": "No se pudo enviar. Inténtalo de nuevo."
 }
 }
