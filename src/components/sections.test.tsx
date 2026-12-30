@@ -16,7 +16,7 @@ describe("Works", () => {
         const [first] = within(region).getAllByRole("heading", { level: 3 });
         expect(first).toHaveTextContent("Sistema de Gestión de Turnos");
         expect(region).toHaveTextContent("SaaS multi-tenant · RBAC · JWT");
-        expect(region).toHaveTextContent("CI con GitHub Actions");
+        expect(region).toHaveTextContent("✓ CI con GitHub Actions");
     });
 
     it.each([

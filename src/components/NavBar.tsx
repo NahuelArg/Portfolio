@@ -8,8 +8,8 @@ const NavBar = () => {
     const { i18n } = useTranslation();
 
     return (
-        <nav className="fixed top-0 z-50 w-full border-b border-line bg-bg px-4 py-3 sm:px-8">
-            <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <nav className="fixed top-0 z-50 w-full border-b border-line bg-bg py-3">
+            <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-8">
                 <Link to="/" onClick={() => window.scrollTo(0, 0)} className="font-mono text-sm font-semibold text-text">
                     <span aria-hidden="true" className="mr-2 text-accent">✻</span>
                     Nahuel Argañaraz

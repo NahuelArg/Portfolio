@@ -50,7 +50,7 @@
     },
     "shiftManagementSystem": {
       "name": "Sistema de Gestión de Turnos",
-      "highlights": ["SaaS multi-tenant · RBAC · JWT", "~220 tests", "CI con GitHub Actions"],
+      "highlights": ["SaaS multi-tenant · RBAC · JWT", "✓ ~220 tests", "✓ CI con GitHub Actions"],
       "description": "SaaS B2B multi-tenant de reservas en producción. RBAC de 3 roles (Guards de NestJS), autenticación JWT y reservas sin race conditions mediante transacciones de PostgreSQL con advisory locks por negocio. ~220 tests en Jest (unitarios + e2e contra PostgreSQL real), CI con GitHub Actions, auditoría de seguridad de 24 issues y API documentada con Swagger."
     },
     "countriesInfoApp": {

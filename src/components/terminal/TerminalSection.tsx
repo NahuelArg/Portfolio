@@ -13,7 +13,7 @@ interface ITerminalSectionProps {
 const TerminalSection: FC<ITerminalSectionProps> = ({ id, command, note, title, children }) => {
     const headingId = `${id}-title`;
     return (
-        <section id={id} aria-labelledby={headingId} className="scroll-mt-28 pt-20">
+        <section id={id} aria-labelledby={headingId} className="scroll-mt-12 pt-20 md:scroll-mt-4">
             <p className="rounded bg-surface px-4 py-2 font-mono text-sm text-muted">
                 <span aria-hidden="true" className="mr-2 text-accent">&gt;</span>
                 {command}
