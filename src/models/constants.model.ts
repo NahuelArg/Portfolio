@@ -16,10 +16,14 @@ export interface IExperienceCopy {
     points: string[];
 }
 
+/** Keys of `about.techCategories` in the locale files, in display order. */
+export const TECH_CATEGORIES = ["server", "database", "interface", "tools", "ai", "learning"] as const;
+export type TechCategory = (typeof TECH_CATEGORIES)[number];
+
 export interface ITechnology {
     id: number;
     name: string;
-    category: string;
+    category: TechCategory;
 }
 
 export interface IProject {

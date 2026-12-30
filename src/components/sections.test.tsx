@@ -20,8 +20,8 @@ describe("Works", () => {
             "●Chat con LLM para analizar la reputación de hoteles",
             "●Cash Register MVP",
         ]);
-        expect(region).toHaveTextContent("SaaS multiempresa · 3 roles · JWT");
-        expect(region).toHaveTextContent("✓ CI con GitHub Actions");
+        expect(region).toHaveTextContent("Aplicación multiempresa · 3 roles · JWT");
+        expect(region).toHaveTextContent("✓ Integración continua con GitHub Actions");
     });
 
     it.each([
@@ -30,7 +30,7 @@ describe("Works", () => {
     ])("links %s to its code and demo", (name, code, demo) => {
         render(<Works />);
         const codeLink = screen.getByRole("link", { name: `código: ${name}` });
-        const demoLink = screen.getByRole("link", { name: `demo: ${name}` });
+        const demoLink = screen.getByRole("link", { name: `aplicación: ${name}` });
         expect(codeLink).toHaveAttribute("href", code);
         expect(demoLink).toHaveAttribute("href", demo);
         for (const link of [codeLink, demoLink]) expect(link).toHaveAttribute("rel", "noopener noreferrer");
@@ -43,10 +43,10 @@ describe("Works without a live demo", () => {
         const hotel = "Chat con LLM para analizar la reputación de hoteles";
         expect(screen.getByRole("link", { name: "código: Bar Costes" }))
             .toHaveAttribute("href", "https://github.com/NahuelArg/bar-costes");
-        expect(screen.queryByRole("link", { name: "demo: Bar Costes" })).toBeNull();
+        expect(screen.queryByRole("link", { name: "aplicación: Bar Costes" })).toBeNull();
         expect(screen.getByRole("link", { name: `vídeo: ${hotel}` }))
             .toHaveAttribute("href", "https://github.com/NahuelArg/agent_conversational/blob/main/demo-agente-hoteles.mp4");
-        expect(screen.queryByRole("link", { name: `demo: ${hotel}` })).toBeNull();
+        expect(screen.queryByRole("link", { name: `aplicación: ${hotel}` })).toBeNull();
     });
 });
 
@@ -66,10 +66,10 @@ describe("Experience", () => {
 describe("About", () => {
     it("groups the stack and links the English certificate", () => {
         render(<About />);
-        for (const category of ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools", "Applied AI", "Learning"]) {
+        for (const category of ["Servidor", "Bases de datos", "Interfaz", "Herramientas y despliegue", "IA aplicada", "En aprendizaje"]) {
             expect(screen.getByText(category)).toBeInTheDocument();
         }
-        expect(screen.getByText("Claude API · Gemini · n8n")).toBeInTheDocument();
+        expect(screen.getByText("Claude · Gemini · n8n")).toBeInTheDocument();
         expect(screen.getByText("Java · Spring Boot")).toBeInTheDocument();
         expect(screen.getByRole("link", { name: "Ver certificado" }))
             .toHaveAttribute("href", "https://cert.efset.org/en/GvvoUw");

@@ -1,9 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { technologies } from "../../constants";
+import { TECH_CATEGORIES } from "../../models/constants.model";
 import OutputLine from "../terminal/OutputLine";
 import TerminalSection from "../terminal/TerminalSection";
-
-const CATEGORIES = ["Backend · Core", "Database & ORM", "Frontend", "DevOps & Tools", "Applied AI", "Learning"];
 
 const About = () => {
     const { t } = useTranslation();
@@ -23,11 +22,11 @@ const About = () => {
                 </a>
             </p>
             <div className="mt-10 grid gap-6 sm:grid-cols-2">
-                {CATEGORIES.map(category => (
+                {TECH_CATEGORIES.map(category => (
                     <div key={category}>
                         <h3 className="font-mono font-semibold">
                             <span aria-hidden="true" className="mr-3 text-accent">●</span>
-                            <span>{category}</span>
+                            <span>{t(`about.techCategories.${category}`)}</span>
                         </h3>
                         <div className="mt-2">
                             <OutputLine>
